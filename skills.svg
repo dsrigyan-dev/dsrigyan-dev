@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d14"/><stop offset="100%" stop-color="#060a10"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00ffaa"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="220" fill="url(#bg)" rx="6"/>
+  <rect x="0" y="0" width="900" height="1" fill="#1a2540" opacity="0.5"/>
+  <rect x="0" y="219" width="900" height="1" fill="#1a2540" opacity="0.5"/>
+
+  <!-- Section title -->
+  <rect x="40" y="16" width="3" height="16" rx="1.5" fill="#00c8ff"/>
+  <text x="50" y="29" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="15" font-weight="700" fill="white" letter-spacing="0.5">Technical Skills</text>
+  <rect x="40" y="35" width="820" height="1" fill="#1a2540" opacity="0.6"/>
+
+  <!-- LEFT COLUMN — skill bars -->
+  <!-- Python & R -->
+  <text x="40" y="58" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#d0e4f8">Python &amp; R</text>
+  <text x="205" y="58" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#5880a8">Expert</text>
+  <rect x="40"  y="62" width="240" height="3" rx="1.5" fill="#1a2540"/>
+  <rect x="40"  y="62" width="221" height="3" rx="1.5" fill="url(#barGrad)"/>
+
+  <!-- Tableau & Power BI -->
+  <text x="40" y="82" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#d0e4f8">Tableau &amp; Power BI</text>
+  <text x="205" y="82" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#5880a8">Expert</text>
+  <rect x="40"  y="86" width="240" height="3" rx="1.5" fill="#1a2540"/>
+  <rect x="40"  y="86" width="228" height="3" rx="1.5" fill="url(#barGrad)"/>
+
+  <!-- SQL / Teradata / Oracle -->
+  <text x="40" y="106" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#d0e4f8">SQL / Teradata / Oracle</text>
+  <text x="205" y="106" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#5880a8">Expert</text>
+  <rect x="40"  y="110" width="240" height="3" rx="1.5" fill="#1a2540"/>
+  <rect x="40"  y="110" width="228" height="3" rx="1.5" fill="url(#barGrad)"/>
+
+  <!-- SAS / SPSS -->
+  <text x="40" y="130" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#d0e4f8">SAS / SAS EG / SPSS</text>
+  <text x="205" y="130" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#5880a8">Advanced</text>
+  <rect x="40"  y="134" width="240" height="3" rx="1.5" fill="#1a2540"/>
+  <rect x="40"  y="134" width="204" height="3" rx="1.5" fill="url(#barGrad)"/>
+
+  <!-- Azure / AWS -->
+  <text x="40" y="154" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#d0e4f8">Azure / AWS / Cloud</text>
+  <text x="205" y="154" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#5880a8">Advanced</text>
+  <rect x="40"  y="158" width="240" height="3" rx="1.5" fill="#1a2540"/>
+  <rect x="40"  y="158" width="197" height="3" rx="1.5" fill="url(#barGrad)"/>
+
+  <!-- VBA -->
+  <text x="40" y="178" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#d0e4f8">VBA / Window Script</text>
+  <text x="205" y="178" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#5880a8">Expert</text>
+  <rect x="40"  y="182" width="240" height="3" rx="1.5" fill="#1a2540"/>
+  <rect x="40"  y="182" width="211" height="3" rx="1.5" fill="url(#barGrad)"/>
+
+  <!-- SALESFORCE -->
+  <text x="40" y="202" font-family="'IBM Plex Mono',monospace" font-size="10" fill="#d0e4f8">Salesforce / SOQL</text>
+  <text x="205" y="202" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#5880a8">Advanced</text>
+  <rect x="40"  y="206" width="240" height="3" rx="1.5" fill="#1a2540"/>
+  <rect x="40"  y="206" width="187" height="3" rx="1.5" fill="url(#barGrad)"/>
+
+  <!-- Vertical divider -->
+  <rect x="310" y="42" width="1" height="168" fill="#1a2540" opacity="0.6"/>
+
+  <!-- MIDDLE COLUMN — competency tags -->
+  <text x="326" y="58" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#00c8ff" letter-spacing="1.5">LEADERSHIP</text>
+  <!-- tag row 1 -->
+  <rect x="326" y="64" width="92" height="18" rx="2" fill="#0e1520" stroke="#1a2540" stroke-width="1"/>
+  <text x="372" y="77" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#d0e4f8" text-anchor="middle">Team Leadership</text>
+  <rect x="424" y="64" width="102" height="18" rx="2" fill="#0e1520" stroke="#1a2540" stroke-width="1"/>
+  <text x="475" y="77" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#d0e4f8" text-anchor="middle">Stakeholder Mgmt</text>
+  <rect x="532" y="64" width="78" height="18" rx="2" fill="rgba(0,200,255,0.08)" stroke="rgba(0,200,255,0.3)" stroke-width="1"/>
+  <text x="571" y="77" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#00c8ff" text-anchor="middle">Agile / Scrum</text>
+
+  <text x="326" y="100" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#00ffaa" letter-spacing="1.5">ANALYTICS &amp; AI</text>
+  <rect x="326" y="106" width="110" height="18" rx="2" fill="rgba(0,255,170,0.06)" stroke="rgba(0,255,170,0.25)" stroke-width="1"/>
+  <text x="381" y="119" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#00ffaa" text-anchor="middle">Predictive Analytics</text>
+  <rect x="442" y="106" width="92" height="18" rx="2" fill="rgba(0,255,170,0.06)" stroke="rgba(0,255,170,0.25)" stroke-width="1"/>
+  <text x="488" y="119" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#00ffaa" text-anchor="middle">Machine Learning</text>
+  <rect x="540" y="106" width="72" height="18" rx="2" fill="#0e1520" stroke="#1a2540" stroke-width="1"/>
+  <text x="576" y="119" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#d0e4f8" text-anchor="middle">AI Automation</text>
+
+  <text x="326" y="142" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#ffcc44" letter-spacing="1.5">DATA ENGINEERING</text>
+  <rect x="326" y="148" width="84" height="18" rx="2" fill="rgba(255,204,68,0.06)" stroke="rgba(255,204,68,0.25)" stroke-width="1"/>
+  <text x="368" y="161" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#ffcc44" text-anchor="middle">ETL Pipelines</text>
+  <rect x="416" y="148" width="104" height="18" rx="2" fill="rgba(255,204,68,0.06)" stroke="rgba(255,204,68,0.25)" stroke-width="1"/>
+  <text x="468" y="161" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#ffcc44" text-anchor="middle">Data Warehousing</text>
+  <rect x="526" y="148" width="88" height="18" rx="2" fill="#0e1520" stroke="#1a2540" stroke-width="1"/>
+  <text x="570" y="161" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#d0e4f8" text-anchor="middle">Data Governance</text>
+
+  <text x="326" y="184" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#a855f7" letter-spacing="1.5">VISUALISATION</text>
+  <rect x="326" y="190" width="96" height="18" rx="2" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.25)" stroke-width="1"/>
+  <text x="374" y="203" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#a855f7" text-anchor="middle">Dashboard Dev</text>
+  <rect x="428" y="190" width="66" height="18" rx="2" fill="#0e1520" stroke="#1a2540" stroke-width="1"/>
+  <text x="461" y="203" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#d0e4f8" text-anchor="middle">KPI Design</text>
+  <rect x="500" y="190" width="74" height="18" rx="2" fill="#0e1520" stroke="#1a2540" stroke-width="1"/>
+  <text x="537" y="203" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#d0e4f8" text-anchor="middle">Storytelling</text>
+
+  <!-- Right divider -->
+  <rect x="634" y="42" width="1" height="168" fill="#1a2540" opacity="0.6"/>
+
+  <!-- RIGHT COLUMN — AI/ChatGPT highlight box -->
+  <text x="650" y="58" font-family="'IBM Plex Mono',monospace" font-size="9" fill="#00c8ff" letter-spacing="1.5">AI INNOVATION</text>
+
+  <rect x="650" y="64" width="212" height="56" rx="3" fill="rgba(0,200,255,0.06)" stroke="rgba(0,200,255,0.2)" stroke-width="1"/>
+  <text x="756" y="83" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="20" font-weight="700" fill="#00c8ff" text-anchor="middle" filter="url(#glow)">ChatGPT API</text>
+  <text x="756" y="99" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#5880a8" text-anchor="middle">Survey validation automation</text>
+  <text x="756" y="112" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#5880a8" text-anchor="middle">Workflow intelligence tools</text>
+
+  <rect x="650" y="128" width="212" height="40" rx="3" fill="rgba(0,255,170,0.05)" stroke="rgba(0,255,170,0.18)" stroke-width="1"/>
+  <text x="756" y="144" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="16" font-weight="700" fill="#00ffaa" text-anchor="middle">Python Automation</text>
+  <text x="756" y="158" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#5880a8" text-anchor="middle">Custom extraction &amp; pipeline tools</text>
+
+  <rect x="650" y="176" width="100" height="36" rx="3" fill="#0e1520" stroke="#1a2540" stroke-width="1"/>
+  <text x="700" y="190" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="13" font-weight="700" fill="white" text-anchor="middle">Microsoft</text>
+  <text x="700" y="204" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#00c8ff" text-anchor="middle">Azure Cloud</text>
+
+  <rect x="758" y="176" width="104" height="36" rx="3" fill="#0e1520" stroke="#1a2540" stroke-width="1"/>
+  <text x="810" y="190" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="13" font-weight="700" fill="white" text-anchor="middle">Tableau</text>
+  <text x="810" y="204" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#00ffaa" text-anchor="middle">Migration Expert</text>
+</svg>

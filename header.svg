@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&amp;family=IBM+Plex+Mono:wght@300;400;500&amp;family=IBM+Plex+Sans:wght@300;400;500&amp;display=swap');
+    </style>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#040810"/>
+      <stop offset="50%"  stop-color="#06101e"/>
+      <stop offset="100%" stop-color="#040608"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#00c8ff"/>
+      <stop offset="100%" stop-color="#00ffaa"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#00c8ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00ffaa" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="stat1top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#00c8ff"/>
+    </linearGradient>
+    <linearGradient id="stat2top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ffaa"/><stop offset="100%" stop-color="#00ffaa"/>
+    </linearGradient>
+    <linearGradient id="stat3top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffcc44"/><stop offset="100%" stop-color="#ffcc44"/>
+    </linearGradient>
+    <linearGradient id="stat4top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <!-- grid pattern -->
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(0,200,255,0.04)" stroke-width="1"/>
+    </pattern>
+    <!-- glow filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="280" fill="url(#bg)" rx="6"/>
+  <!-- Grid overlay -->
+  <rect width="900" height="280" fill="url(#grid)" rx="6" opacity="0.6"
+        mask="url(#gridmask)"/>
+  <defs>
+    <radialGradient id="gridFade" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="white"/>
+      <stop offset="100%" stop-color="black"/>
+    </radialGradient>
+    <mask id="gridmask">
+      <rect width="900" height="280" fill="url(#gridFade)"/>
+    </mask>
+  </defs>
+  <!-- Glow orb top centre -->
+  <ellipse cx="320" cy="-40" rx="350" ry="180" fill="rgba(0,200,255,0.07)"/>
+  <ellipse cx="100" cy="140" rx="160" ry="120" fill="rgba(168,85,247,0.05)"/>
+
+  <!-- Left accent bar -->
+  <rect x="40" y="40" width="3" height="120" rx="2" fill="url(#nameGrad)"/>
+
+  <!-- LABEL -->
+  <text x="54" y="58" font-family="'IBM Plex Mono', monospace" font-size="10" fill="#00c8ff" letter-spacing="3" font-weight="400">HEAD OF DATA &amp; ANALYTICS</text>
+
+  <!-- NAME — big Barlow Condensed -->
+  <text x="54" y="112" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="68" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1" filter="url(#glow)">DEEPANKAR</text>
+  <text x="54" y="166" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="68" font-weight="800" fill="white" letter-spacing="-1">SRIGYAN</text>
+
+  <!-- Subtitle line -->
+  <rect x="54" y="178" width="440" height="1" fill="url(#accentLine)"/>
+  <text x="54" y="196" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="12" fill="#5880a8" font-weight="300" letter-spacing="0.3">19+ Years · Cloud Architecture · BI Transformation · AI Automation · 9 Industries</text>
+
+  <!-- Contact pills -->
+  <!-- Email -->
+  <rect x="54"  y="212" width="180" height="22" rx="2" fill="rgba(255,255,255,0.03)" stroke="#1a2540" stroke-width="1"/>
+  <text x="64"  y="227" font-family="'IBM Plex Mono', monospace" font-size="9" fill="#5880a8">✉  dsrigyan.jobs@gmail.com</text>
+  <!-- LinkedIn -->
+  <rect x="242" y="212" width="148" height="22" rx="2" fill="rgba(255,255,255,0.03)" stroke="#1a2540" stroke-width="1"/>
+  <text x="252" y="227" font-family="'IBM Plex Mono', monospace" font-size="9" fill="#5880a8">in  linkedin.com/in/dsrigyan</text>
+  <!-- GitHub -->
+  <rect x="398" y="212" width="148" height="22" rx="2" fill="rgba(255,255,255,0.03)" stroke="#1a2540" stroke-width="1"/>
+  <text x="408" y="227" font-family="'IBM Plex Mono', monospace" font-size="9" fill="#5880a8">⌥  github.com/dsrigyan-dev</text>
+
+  <!-- STAT BUBBLES — right side -->
+  <!-- Stat 1: 19+ years -->
+  <rect x="612" y="40" width="78" height="72" rx="4" fill="#090d14" stroke="#1a2540" stroke-width="1"/>
+  <rect x="612" y="40" width="78" height="3"  rx="2" fill="#00c8ff"/>
+  <text x="651" y="90" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="32" font-weight="700" fill="#00c8ff" text-anchor="middle" letter-spacing="-0.5">19+</text>
+  <text x="651" y="104" font-family="'IBM Plex Mono', monospace" font-size="8" fill="#5880a8" text-anchor="middle" letter-spacing="1.5">YEARS EXP.</text>
+
+  <!-- Stat 2: 9 industries -->
+  <rect x="700" y="40" width="78" height="72" rx="4" fill="#090d14" stroke="#1a2540" stroke-width="1"/>
+  <rect x="700" y="40" width="78" height="3"  rx="2" fill="#00ffaa"/>
+  <text x="739" y="90" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="32" font-weight="700" fill="#00ffaa" text-anchor="middle" letter-spacing="-0.5">9</text>
+  <text x="739" y="104" font-family="'IBM Plex Mono', monospace" font-size="8" fill="#5880a8" text-anchor="middle" letter-spacing="1.5">INDUSTRIES</text>
+
+  <!-- Stat 3: Team 12 -->
+  <rect x="788" y="40" width="78" height="72" rx="4" fill="#090d14" stroke="#1a2540" stroke-width="1"/>
+  <rect x="788" y="40" width="78" height="3"  rx="2" fill="#ffcc44"/>
+  <text x="827" y="90" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="32" font-weight="700" fill="#ffcc44" text-anchor="middle" letter-spacing="-0.5">12</text>
+  <text x="827" y="104" font-family="'IBM Plex Mono', monospace" font-size="8" fill="#5880a8" text-anchor="middle" letter-spacing="1.5">TEAM LED</text>
+
+  <!-- Stat 4: 15+ tech -->
+  <rect x="612" y="122" width="254" height="72" rx="4" fill="#090d14" stroke="#1a2540" stroke-width="1"/>
+  <rect x="612" y="122" width="254" height="3"  rx="2" fill="#a855f7"/>
+  <text x="739" y="168" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="32" font-weight="700" fill="#a855f7" text-anchor="middle" letter-spacing="-0.5">15+</text>
+  <text x="739" y="182" font-family="'IBM Plex Mono', monospace" font-size="8" fill="#5880a8" text-anchor="middle" letter-spacing="1.5">TECH PLATFORMS</text>
+
+  <!-- Bottom decoration line -->
+  <rect x="40" y="260" width="820" height="1" fill="url(#accentLine)" opacity="0.4"/>
+  <text x="40" y="274" font-family="'IBM Plex Mono', monospace" font-size="8" fill="#243050" letter-spacing="2">◈ SENIOR DATA &amp; ANALYTICS LEADER  ·  LEEDS, UK  ·  AVAILABLE FOR FRACTIONAL / CONTRACT ENGAGEMENTS</text>
+</svg>

@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#060c18"/>
+      <stop offset="100%" stop-color="#040810"/>
+    </linearGradient>
+    <linearGradient id="baseline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#253660" stop-opacity="0"/>
+      <stop offset="8%"   stop-color="#253660"/>
+      <stop offset="92%"  stop-color="#253660"/>
+      <stop offset="100%" stop-color="#253660" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#00c8ff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00c8ff" stop-opacity="0.7"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glowbig"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <!-- BG -->
+  <rect width="900" height="200" fill="url(#bg)" rx="0"/>
+  <rect x="0" y="0" width="900" height="1"   fill="rgba(26,37,64,0.8)"/>
+  <rect x="0" y="199" width="900" height="1" fill="rgba(0,200,255,0.15)"/>
+
+  <!-- Section header -->
+  <rect x="40" y="16" width="3" height="16" rx="1.5" fill="#00c8ff"/>
+  <text x="50" y="29" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="15" font-weight="700" fill="white" letter-spacing="0.5">Career Progression  2007 — Present</text>
+  <text x="760" y="29" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#5880a8" letter-spacing="1.5">19 YEARS · 7 ROLES · 3 GEOGRAPHIES</text>
+
+  <!-- Year ticks -->
+  <text x="40"  y="52" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#243050">2007</text>
+  <text x="137" y="52" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#243050">2009</text>
+  <text x="225" y="52" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#243050">2011</text>
+  <text x="333" y="52" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#243050">2014</text>
+  <text x="475" y="52" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#243050">2017</text>
+  <text x="608" y="52" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#243050">2020</text>
+  <text x="745" y="52" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#243050">2023</text>
+  <text x="856" y="52" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" fill="#00c8ff" font-weight="600" filter="url(#glow)">2026</text>
+
+  <!-- Baseline -->
+  <rect x="40" y="102" width="826" height="1" fill="url(#baseline)"/>
+
+  <!-- 
+    Track: 40px left margin, 826px wide = Jan 2007 to Mar 2026 = 230 months
+    Each month = 826/230 = 3.59px
+
+    RBS:      Jan07–Dec08  =   0–24mo  x=40     w=86
+    MNYL:     Jan09–Mar10  =  24–39mo  x=126    w=54
+    Religare: Mar10–May11  =  39–52mo  x=180    w=47
+    IndusInd: Jun11–Jan14  =  53–84mo  x=230    w=111
+    EXL:      Jan14–Sep20  =  84–164mo x=341    w=287
+    L&W:      Sep20–Aug23  = 164–200mo x=628    w=129
+    WeIng:    Sep23–Mar26  = 200–230mo x=757    w=108
+  -->
+
+  <!-- RBS bar (blue) -->
+  <rect x="40" y="64" width="86" height="36" rx="3" fill="url(#rbs_grad)"/>
+  <defs>
+    <linearGradient id="rbs_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a6ea0"/><stop offset="100%" stop-color="#0a4a7a"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="64" width="86" height="36" rx="3" fill="rgba(255,255,255,0.05)"/>
+  <text x="83" y="78" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="12" font-weight="700" fill="white" text-anchor="middle">RBS</text>
+  <text x="83" y="91" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="9" fill="rgba(255,255,255,0.55)" text-anchor="middle">2007–08</text>
+  <circle cx="83" cy="103" r="4" fill="#040608" stroke="#1a8ece" stroke-width="2"/>
+  <text x="83" y="120" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#5880a8" text-anchor="middle">Consumer Banking</text>
+
+  <!-- MNYL bar (purple) -->
+  <rect x="126" y="64" width="54" height="36" rx="3" fill="url(#mnyl_grad)"/>
+  <defs>
+    <linearGradient id="mnyl_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7a2aaa"/><stop offset="100%" stop-color="#5a1a8a"/>
+    </linearGradient>
+  </defs>
+  <rect x="126" y="64" width="54" height="36" rx="3" fill="rgba(255,255,255,0.05)"/>
+  <text x="153" y="78" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="11" font-weight="700" fill="white" text-anchor="middle">MNYL</text>
+  <text x="153" y="91" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="9" fill="rgba(255,255,255,0.55)" text-anchor="middle">2009–10</text>
+  <circle cx="153" cy="103" r="4" fill="#040608" stroke="#9a44cc" stroke-width="2"/>
+  <text x="153" y="120" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#5880a8" text-anchor="middle">BI Executive</text>
+
+  <!-- Religare bar (teal) -->
+  <rect x="180" y="64" width="47" height="36" rx="3" fill="url(#rel_grad)"/>
+  <defs>
+    <linearGradient id="rel_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#008a74"/><stop offset="100%" stop-color="#006a5a"/>
+    </linearGradient>
+  </defs>
+  <rect x="180" y="64" width="47" height="36" rx="3" fill="rgba(255,255,255,0.05)"/>
+  <text x="203" y="78" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="10" font-weight="700" fill="white" text-anchor="middle">Religare</text>
+  <text x="203" y="91" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="9" fill="rgba(255,255,255,0.55)" text-anchor="middle">2010–11</text>
+  <circle cx="203" cy="103" r="4" fill="#040608" stroke="#00aa88" stroke-width="2"/>
+  <text x="203" y="120" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#5880a8" text-anchor="middle">Sr. BI Exec.</text>
+
+  <!-- IndusInd bar (gold) -->
+  <rect x="230" y="64" width="111" height="36" rx="3" fill="url(#ind_grad)"/>
+  <defs>
+    <linearGradient id="ind_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c08800"/><stop offset="100%" stop-color="#7a5500"/>
+    </linearGradient>
+  </defs>
+  <rect x="230" y="64" width="111" height="36" rx="3" fill="rgba(255,255,255,0.05)"/>
+  <text x="285" y="78" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="12" font-weight="700" fill="white" text-anchor="middle">IndusInd Bank</text>
+  <text x="285" y="91" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="9" fill="rgba(255,255,255,0.55)" text-anchor="middle">2011–2014</text>
+  <circle cx="285" cy="103" r="4" fill="#040608" stroke="#e0a800" stroke-width="2"/>
+  <text x="285" y="120" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#5880a8" text-anchor="middle">Deputy Manager</text>
+
+  <!-- EXL bar (deep blue) — biggest bar -->
+  <rect x="341" y="64" width="287" height="36" rx="3" fill="url(#exl_grad)"/>
+  <defs>
+    <linearGradient id="exl_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0058bb"/><stop offset="100%" stop-color="#003a7a"/>
+    </linearGradient>
+  </defs>
+  <rect x="341" y="64" width="287" height="36" rx="3" fill="rgba(255,255,255,0.05)"/>
+  <text x="484" y="78" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="14" font-weight="700" fill="white" text-anchor="middle">EXL Service</text>
+  <text x="484" y="92" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="9" fill="rgba(255,255,255,0.55)" text-anchor="middle">2014 – 2020  ·  6.5 years</text>
+  <circle cx="484" cy="103" r="4" fill="#040608" stroke="#2288ff" stroke-width="2"/>
+  <text x="484" y="120" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#5880a8" text-anchor="middle">Manager BI &amp; Analytics</text>
+
+  <!-- L&W bar (dark cyan) -->
+  <rect x="628" y="64" width="129" height="36" rx="3" fill="url(#lw_grad)"/>
+  <defs>
+    <linearGradient id="lw_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#007878"/><stop offset="100%" stop-color="#005050"/>
+    </linearGradient>
+  </defs>
+  <rect x="628" y="64" width="129" height="36" rx="3" fill="rgba(255,255,255,0.05)"/>
+  <text x="692" y="78" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="13" font-weight="700" fill="white" text-anchor="middle">Light &amp; Wonder</text>
+  <text x="692" y="92" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="9" fill="rgba(255,255,255,0.55)" text-anchor="middle">2020–2023</text>
+  <circle cx="692" cy="103" r="4" fill="#040608" stroke="#00cccc" stroke-width="2"/>
+  <text x="692" y="120" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#5880a8" text-anchor="middle">Manager BI &amp; Analytics</text>
+
+  <!-- We Ingenious bar (orange-red) — current, to right edge -->
+  <rect x="757" y="60" width="109" height="40" rx="3" fill="url(#wi_grad)" filter="url(#glow)"/>
+  <defs>
+    <linearGradient id="wi_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff5500"/><stop offset="100%" stop-color="#aa3300"/>
+    </linearGradient>
+  </defs>
+  <rect x="757" y="60" width="109" height="40" rx="3" fill="rgba(255,255,255,0.07)"/>
+  <!-- NOW badge -->
+  <rect x="800" y="56" width="28" height="13" rx="2" fill="#ff6b35"/>
+  <text x="814" y="66" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="white" text-anchor="middle" font-weight="600" letter-spacing="1">NOW</text>
+  <text x="811" y="77" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="11" font-weight="700" fill="white" text-anchor="middle">We Ingenious</text>
+  <text x="811" y="90" font-family="'Barlow Condensed','Arial Narrow',sans-serif" font-size="9" fill="rgba(255,255,255,0.65)" text-anchor="middle">2023–2026</text>
+  <circle cx="811" cy="103" r="5" fill="#040608" stroke="#ff6b35" stroke-width="2.5" filter="url(#glow)"/>
+  <text x="811" y="120" font-family="'IBM Plex Mono',monospace" font-size="7.5" fill="#ff6b35" text-anchor="middle">Head of Data</text>
+
+  <!-- Seniority arrow -->
+  <rect x="40" y="142" width="826" height="1" fill="url(#arrow)"/>
+  <polygon points="866,139 870,142.5 866,146" fill="#00c8ff" opacity="0.7"/>
+  <text x="40"  y="158" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#243050" letter-spacing="1">ANALYST</text>
+  <text x="758" y="158" font-family="'IBM Plex Mono',monospace" font-size="8" fill="#00c8ff" letter-spacing="1" filter="url(#glow)">HEAD OF DATA &amp; ANALYTICS</text>
+
+  <!-- Bottom info bar -->
+  <rect x="0" y="174" width="900" height="26" fill="rgba(10,13,20,0.6)"/>
+  <text x="40" y="191" font-family="'IBM Plex Mono',monospace" font-size="8.5" fill="#5880a8" letter-spacing="0.5">Industries: Marketing Consultancy  ·  Banking  ·  eCommerce  ·  Gaming/iGaming  ·  Utilities  ·  Insurance  ·  Real Estate  ·  Hospitality  ·  OTA</text>
+</svg>
